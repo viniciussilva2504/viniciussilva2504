@@ -2,9 +2,27 @@
 
 ### QA Analyst / QA Tester · Porto, Portugal · Open to work
 
-QA analyst focused on test design, web and mobile automation, API checks and defect notes that say what was observed and what was not.
+QA analyst focused on test design, functional and regression testing, web and mobile automation, API checks, and defect notes that say what was observed and what was not.
 
 https://portfolio-ebon-nine-95.vercel.app/
+
+---
+
+## Featured QA projects
+
+<!-- Upcoming, not published yet: qa-toolkit — https://github.com/viniciussilva2504/qa-toolkit -->
+
+- **[Restful-Booker_API_Postman](https://github.com/viniciussilva2504/Restful-Booker_API_Postman)** — Postman API tests for Restful-Booker, run with Newman in GitHub Actions, with an HTML report from each run.
+- **[teste_Cypress_AgendaDeContatos](https://github.com/viniciussilva2504/teste_Cypress_AgendaDeContatos)** — Cypress E2E for Agenda de Contatos: create, edit, and delete, negative cases, and a phone-sized viewport, with the API stubbed through `cy.intercept`, GitHub Actions, and a Mochawesome HTML report.
+- **[Urban_Scooter_Automation](https://github.com/viniciussilva2504/Urban_Scooter_Automation)** — Selenium and pytest with the Page Object Model for the Urban Scooter site, plus a Postman collection, Appium Android cases, and the test-case workbook.
+- **[Urban_Routes_Automation](https://github.com/viniciussilva2504/Urban_Routes_Automation)** — Selenium and pytest end-to-end coverage of an Urban Routes ride request, with page objects.
+- **[ZU_Python_Automation](https://github.com/viniciussilva2504/ZU_Python_Automation)** — Appium and pytest mobile tests for the ZU Android app: it opens, and onboarding reaches the final screen.
+
+## More QA work
+
+- **[OpenClaw_Account_Deletion_QA_Project](https://github.com/viniciussilva2504/OpenClaw_Account_Deletion_QA_Project)** — QA case study of an account-deletion flow (bug report, test plan, evidence) and Playwright checks against a local HTML harness with a mocked endpoint.
+- **[Urban.Grocers_Postman](https://github.com/viniciussilva2504/Urban.Grocers_Postman)** — Postman collection and environment for the Urban Grocers API (kits and products), with scripted checks.
+- **[social_media_API](https://github.com/viniciussilva2504/social_media_API)** — Django REST API for ant.social (accounts, posts, follows, comments) with pytest checks, including regressions for known bugs.
 
 ---
 
@@ -21,21 +39,20 @@ https://portfolio-ebon-nine-95.vercel.app/
 
 ---
 
-## Featured QA projects
-
-- **[teste_Cypress_AgendaDeContatos](https://github.com/viniciussilva2504/teste_Cypress_AgendaDeContatos)** — Cypress E2E for Agenda de Contatos: create, edit, and delete contacts, negative cases, and a mobile viewport, with the shared API mocked via `cy.intercept` and a GitHub Actions run.
-- **[Urban.Grocers_Postman](https://github.com/viniciussilva2504/Urban.Grocers_Postman)** — Postman collection and environment for the Urban Grocers API (kits and products), with scripted checks.
-- **[OpenClaw_Account_Deletion_QA_Project](https://github.com/viniciussilva2504/OpenClaw_Account_Deletion_QA_Project)** — QA case study of an account-deletion flow (bug report, test plan, evidence) and Playwright checks against a local HTML harness with a mocked endpoint.
-- **[Urban_Scooter_Automation](https://github.com/viniciussilva2504/Urban_Scooter_Automation)** — Python, pytest, Selenium WebDriver, and Page Object Model coverage of Urban Scooter web rental flows, with API and Appium Android tests in the same repo.
-- **[social_media_API](https://github.com/viniciussilva2504/social_media_API)** — Django REST API for ant.social (accounts, posts, follows, comments) with pytest checks, including regressions for known bugs.
-
----
-
 ## Education
 
-**TripleTen — QA Engineering** · Completed October 2026
+- **QA Engineering Bootcamp (Software Testing)** — TripleTen · Apr 2026 – Oct 2026 · 330 hours · Completed 29 Oct 2026. Documentation, test design, web, API, and mobile testing, SQL, and test automation (final project: Urban Scooter).
+- **Bachelor-level degree in Systems Analysis and Development** (Análise e Desenvolvimento de Sistemas) — FIAP · In progress
+- **Full-Stack Python Development** — EBAC · Jul 2024 – Apr 2026
 
-Documentation, test design, web, API, and mobile testing, SQL, and test automation (final project: Urban Scooter).
+### Courses and certificates
+
+- **Quality Assurance: Test Planning, Test Design and Bug Management** — Alura · Oct–Dec 2025
+- **QA Career: Testing Processes and Automation** — Alura · Jun 2026
+- **Cypress: E2E Test Automation and Robot Framework** — Alura · Dec 2025 – Feb 2026
+- **Advanced Cypress and Continuous Integration** — Alura · Jun 2026
+- **React 19** — Alura · Jan–Apr 2026
+- **Artificial Intelligence** — EBAC · Aug–Nov 2025
 
 ---
 
