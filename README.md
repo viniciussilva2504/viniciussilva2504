@@ -1,48 +1,64 @@
-# Hi, I'm Vinicius 👋
+<!--
+DRAFT for repo: viniciussilva2504/viniciussilva2504 (profile README). Not published.
+Every number below was measured on 8 Dec 2026 from the repos/CI (see PLAN.md, "Verified facts").
+-->
 
-### QA Analyst / QA Tester · Porto, Portugal · Open to work
+<h1 align="center">Vinicius Jesus da Silva</h1>
+<h3 align="center">QA Engineer | Test Automation | API Testing | Cypress | Selenium | Python</h3>
 
-QA analyst focused on test design, web and mobile automation, API checks and defect notes that say what was observed and what was not.
-
-https://portfolio-ebon-nine-95.vercel.app/
-
----
-
-## Skills
-
-- **Manual testing** — test case design, functional, regression, exploratory, and bug reporting
-- **Cypress** (JavaScript) — E2E specs, fixtures, and `cy.intercept`
-- **Selenium WebDriver** (Python, pytest, Page Object Model)
-- **Postman / Newman** — API collections, environments, and scripted checks
-- **Playwright** — working knowledge (Python and TypeScript) in [OpenClaw_Account_Deletion_QA_Project](https://github.com/viniciussilva2504/OpenClaw_Account_Deletion_QA_Project)
-- **Jest + React Testing Library** — component tests in [efood](https://github.com/viniciussilva2504/efood)
-- **Appium** — basics (Python, pytest)
-- **SQL** · **Git / GitHub Actions** · **Python** · **Linux**
+<p align="center">
+  Porto, Portugal · open to junior QA / QA automation roles<br/>
+  <a href="https://www.linkedin.com/in/vjsilva2504/">LinkedIn</a> ·
+  <a href="https://portfolio-ebon-nine-95.vercel.app/">Portfolio site</a> ·
+  <a href="https://github.com/viniciussilva2504/QA-Portfolio">QA-Portfolio (index of my work)</a>
+</p>
 
 ---
 
-## Featured QA projects
+## About
 
-- **[teste_Cypress_AgendaDeContatos](https://github.com/viniciussilva2504/teste_Cypress_AgendaDeContatos)** — Cypress E2E for Agenda de Contatos: create, edit, and delete contacts, negative cases, and a mobile viewport, with the shared API mocked via `cy.intercept` and a GitHub Actions run.
-- **[Urban.Grocers_Postman](https://github.com/viniciussilva2504/Urban.Grocers_Postman)** — Postman collection and environment for the Urban Grocers API (kits and products), with scripted checks.
-- **[OpenClaw_Account_Deletion_QA_Project](https://github.com/viniciussilva2504/OpenClaw_Account_Deletion_QA_Project)** — QA case study of an account-deletion flow (bug report, test plan, evidence) and Playwright checks against a local HTML harness with a mocked endpoint.
-- **[Urban_Scooter_Automation](https://github.com/viniciussilva2504/Urban_Scooter_Automation)** — Python, pytest, Selenium WebDriver, and Page Object Model coverage of Urban Scooter web rental flows, with API and Appium Android tests in the same repo.
-- **[social_media_API](https://github.com/viniciussilva2504/social_media_API)** — Django REST API for ant.social (accounts, posts, follows, comments) with pytest checks, including regressions for known bugs.
+QA engineer (TripleTen QA Engineering, completed Oct 2026) with a Python and web-development background. I design test cases, automate web, API and mobile checks, and write defect reports that say what was observed and what was not.
 
----
+New here? Start with **[QA-Portfolio](https://github.com/viniciussilva2504/QA-Portfolio)**. It is a map of my test plans, test cases, bug investigations, API tests, automation and CI, with links to the real repos.
 
-## Education
+## What I work with
 
-**TripleTen — QA Engineering** · Completed October 2026
+| Area | Tools (where you can see them) |
+|---|---|
+| Test automation (web) | **Cypress** · **Selenium WebDriver + pytest + Page Object Model** · Playwright (Python/TS) |
+| API testing | **Postman / Newman** (CI) · Python (pytest, Django test client) · Swagger/OpenAPI reading |
+| Mobile | Appium + pytest (Android) |
+| CI | **GitHub Actions** (Newman, Cypress, Django + PostgreSQL) |
+| Test design & docs | Test plans, test cases, risk-based analysis, bug reports with evidence |
+| Also | SQL · Python · JavaScript/TypeScript · Git · Linux |
 
-Documentation, test design, web, API, and mobile testing, SQL, and test automation (final project: Urban Scooter).
+## Featured work
 
----
+| Project | What it shows | Proof |
+|---|---|---|
+| [**ant.social** (social_media_API)](https://github.com/viniciussilva2504/social_media_API) | A Django social network with **no feed algorithm**, tested end to end: 161 automated tests green in GitHub Actions (PostgreSQL), a 99-case manual suite, 18 scenarios, 12 documented findings | [PAC test-plan workbook](https://github.com/viniciussilva2504/social_media_API/blob/HEAD/docs/PAC_Suite_de_Testes_ant_social.xlsx) |
+| [**Restful-Booker API tests**](https://github.com/viniciussilva2504/Restful-Booker_API_Postman) | Postman + Newman suite: 34 requests, 87 assertions, JSON-schema checks, data-driven run, daily scheduled CI, documented API quirks | CI badge + HTML report artifact |
+| [**Agenda de Contatos — Cypress**](https://github.com/viniciussilva2504/teste_Cypress_AgendaDeContatos) | 10 Cypress E2E tests (create/edit/delete, negative cases, mobile viewport) with `cy.intercept` request assertions | GitHub Actions |
+| [**Urban Scooter automation**](https://github.com/viniciussilva2504/Urban_Scooter_Automation) | Selenium + pytest + POM for web flows, plus API and Appium Android tests, all derived from a test-case workbook | Demo GIFs, JUnit reports |
+| [**OpenClaw account-deletion QA case study**](https://github.com/viniciussilva2504/OpenClaw_Account_Deletion_QA_Project) | A bug investigation: report, test plan, evidence, and an explicit statement of what the evidence does *not* prove | Evidence folder + Playwright checks |
+| [**Urban Routes automation**](https://github.com/viniciussilva2504/Urban_Routes_Automation) | Selenium + pytest + POM booking flow, 12 cases including negative checks | Demo GIF |
 
-## Get in touch
+More: [Urban.Grocers_Postman](https://github.com/viniciussilva2504/Urban.Grocers_Postman) (API collection with CI) · [ZU_Python_Automation](https://github.com/viniciussilva2504/ZU_Python_Automation) (Appium onboarding check with screen recording).
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-vjsilva2504-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vjsilva2504/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-online-000000?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-ebon-nine-95.vercel.app)
-[![Email](https://img.shields.io/badge/Email-contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vinicius.silva2504@gmail.com)
+## How I test
 
-🇵🇹 🇬🇧 🇪🇸 Portuguese (native) · English (C1) · Spanish (B2)
+- **Risk first.** I read the code and docs, list what can hurt users, then write cases.
+- **Evidence over claims.** Where I could not reproduce something, the README says so.
+- **Document mismatches.** My ant.social suite found places where the README promised JWT and a followed-only feed while the code did something else.
+- **Automate what repeats**, keep exploratory time for what doesn't.
+
+## Next
+
+- Run the full manual regression of ant.social and automate its books/trade module (the known coverage gap).
+- Add a Cypress Page Object framework and a pytest + requests API framework to the [QA-Portfolio roadmap](https://github.com/viniciussilva2504/QA-Portfolio#roadmap).
+
+## Education & languages
+
+TripleTen — QA Engineering (completed Oct 2026) · Portuguese (native) · English (C1) · Spanish (B2)
+
+<!-- Intentionally not listed: TestRail, Zephyr, Azure DevOps, Jira (no evidence in my repos). -->
