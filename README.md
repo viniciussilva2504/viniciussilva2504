@@ -1,8 +1,3 @@
-<!--
-DRAFT for repo: viniciussilva2504/viniciussilva2504 (profile README). Not published.
-Every number below was measured on 8 Dec 2026 from the repos/CI (see PLAN.md, "Verified facts").
--->
-
 <h1 align="center">Vinicius Jesus da Silva</h1>
 <h3 align="center">QA Engineer | Test Automation | API Testing | Cypress | Selenium | Python</h3>
 
@@ -59,6 +54,9 @@ More: [Urban.Grocers_Postman](https://github.com/viniciussilva2504/Urban.Grocers
 
 ## Education & languages
 
-TripleTen — QA Engineering (completed Oct 2026) · Portuguese (native) · English (C1) · Spanish (B2)
+- TripleTen — QA Engineering bootcamp (completed Oct 2026)
+- Anhanguera — Análise e Desenvolvimento de Sistemas, Systems Analysis and Development (in progress)
+
+Portuguese (native) · English (B1) · Spanish (B2)
 
 <!-- Intentionally not listed: TestRail, Zephyr, Azure DevOps, Jira (no evidence in my repos). -->
